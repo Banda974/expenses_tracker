@@ -1,0 +1,12 @@
+# Static analysis for this project. The Flutter team's recommended rule set,
+# plus a couple of style rules that keep the codebase consistent.
+analyzer:
+  exclude:
+    - build/**
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    always_declare_return_types: true
+    avoid_print: true
+    prefer_single_quotes: true
